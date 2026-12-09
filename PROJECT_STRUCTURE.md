@@ -20,19 +20,19 @@ personal-website/
       copy.js                  # UI + page copy per language
     _includes/
       layouts/
-        base.njk               # HTML shell, nav, lang switch, footer
+        base.njk               # HTML shell, page links, language/theme controls, footer
         post.njk               # Post layout
       post-list-item.njk
     css/
-      site.css                 # Includes self-hosted Source Serif 4
+      site.css                 # Responsive reading layout, light/dark accent palette, self-hosted Source Serif 4
     favicon.svg
     CNAME                        # Custom domain, copied to dist/CNAME
     feed.11ty.js               # /feed.xml and /en/feed.xml
     sitemap.11ty.js            # /sitemap.xml
     robots.11ty.js             # /robots.txt
     404.njk / 404.11tydata.js  # Bilingual 404, noindex
-    index.njk / index.11tydata.js
-    about.njk / about.11tydata.js
+    index.njk / index.11tydata.js    # Current work first, past team leadership, editorial note, CV/email and nonempty writing list
+    about.njk / about.11tydata.js    # CV, grouped roles, editorial work and contact links
     blog/
       index.njk / index.11tydata.js   # Public URL: /thoughts/
       posts/
