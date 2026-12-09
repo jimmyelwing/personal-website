@@ -26,6 +26,7 @@ personal-website/
     css/
       site.css                 # Includes self-hosted Source Serif 4
     favicon.svg
+    CNAME                        # Custom domain, copied to dist/CNAME
     feed.11ty.js               # /feed.xml and /en/feed.xml
     sitemap.11ty.js            # /sitemap.xml
     robots.11ty.js             # /robots.txt
