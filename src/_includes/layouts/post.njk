@@ -33,6 +33,6 @@ layout: layouts/base.njk
   </nav>
   {% endif %}
   <p class="back-link">
-    <a href="{{ '/thoughts/' | localePath(lang) | url }}">{{ copy[lang].thoughts.back }}</a>
+    <a href="{{ routes.thoughts[lang] | url }}">{{ copy[lang].thoughts.back }}</a>
   </p>
 </article>

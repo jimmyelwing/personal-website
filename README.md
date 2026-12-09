@@ -23,11 +23,30 @@ Writes the finished files to `dist/`.
 |------|--------|
 | Name, email, LinkedIn, GitHub | [`src/_data/site.json`](src/_data/site.json) |
 | Copy (sv/en) | [`src/_data/copy.js`](src/_data/copy.js) |
-| New blog post | `src/blog/posts/*.md` with `title`, `description`, `date`, `lang`, and a shared `i18nKey`. The layout comes from `posts.json` |
+| Fixed page URLs | [`src/_data/routes.json`](src/_data/routes.json) — `/`, `/cv/`, `/tankar/` and their `/en/` counterparts |
+| New blog post | `src/blog/posts/*.md` with `title`, `description`, `date`, `lang`, a shared `i18nKey`, and a language-specific `permalink`. The layout comes from `posts.json` |
 | Draft | `draft: true` in front matter — shown by `npm run serve`, omitted from `npm run build` |
 | Feed | `/feed.xml` (Swedish) and `/en/feed.xml` (English) |
 
-Languages: Swedish at `/`, English at `/en/`. Switch with the link in the menu.
+Languages: Swedish at `/`, `/cv/`, `/tankar/`; English under `/en/`. Switch with the link in the menu when a translation exists.
+
+### Formatting a post
+
+Use ordinary Markdown in either language. The layout already supplies the title. A blank line starts a new paragraph; use `##` when a section actually needs a heading.
+
+```markdown
+A colleague wrote:
+
+> The words you want to quote.
+
+Your response continues here.
+
+---
+
+Back in the present, the story continues.
+```
+
+`>` sets the speaker's words apart without repeating them as a pull quote. In the **body** of the post, `---` on a line of its own with a blank line on either side makes a short, centred scene break. No HTML, CSS classes or tags in front matter are needed.
 
 ## GitHub Pages
 

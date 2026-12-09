@@ -5,7 +5,7 @@ personal-website/
   .cursorRules                 # Agent/project rules
   CODING_STYLE.md              # Naming and conventions
   PROJECT_STRUCTURE.md         # This file
-  README.md                    # Build, preview, GitHub Pages + domain
+  README.md                    # Build, preview, Markdown post formatting, GitHub Pages + domain
   package.json
   eleventy.config.js
   lib/
@@ -17,6 +17,7 @@ personal-website/
     _data/
       site.json                # Shared identity (name, links)
       locales.js               # ["sv", "en"]
+      routes.json              # Public URLs per page and language
       copy.js                  # UI + page copy per language
     _includes/
       layouts/
@@ -32,9 +33,9 @@ personal-website/
     robots.11ty.js             # /robots.txt
     404.njk / 404.11tydata.js  # Bilingual 404, noindex
     index.njk / index.11tydata.js    # Current work first, past team leadership, editorial note, CV/email and nonempty writing list
-    about.njk / about.11tydata.js    # CV, grouped roles, editorial work and contact links
+    about.njk / about.11tydata.js    # CV page; public URLs /cv/ and /en/cv/
     blog/
-      index.njk / index.11tydata.js   # Public URL: /thoughts/
+      index.njk / index.11tydata.js   # Public URLs: /tankar/ and /en/thoughts/
       posts/
         posts.json             # Layout for every post
         *.md                   # lang, i18nKey, optional draft (the author’s writing only)
@@ -42,9 +43,10 @@ personal-website/
 ```
 
 ## Languages
-- Swedish at `/`, `/about/`, `/thoughts/`
-- English at `/en/`, `/en/about/`, `/en/thoughts/`
-- Pair translated posts with the same `i18nKey` in front matter
+- Swedish at `/`, `/cv/`, `/tankar/`
+- English at `/en/`, `/en/cv/`, `/en/thoughts/`
+- Fixed pages take their URLs from `src/_data/routes.json` via `routeKey`
+- Pair translated posts with the same `i18nKey` in front matter; language switch and hreflang only appear when both versions exist
 - `draft: true` is included in `npm run serve` and omitted from `npm run build`
 - Source Serif 4 is copied from `@fontsource-variable/source-serif-4` into `dist/fonts/` at build time
 

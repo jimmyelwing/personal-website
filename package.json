@@ -6,7 +6,7 @@
   "description": "Personlig hemsida – CV, thoughts, deploy till GitHub Pages",
   "scripts": {
     "build": "npm run clean && eleventy",
-    "serve": "eleventy --serve",
+    "serve": "npm run clean && eleventy --serve",
     "clean": "node --input-type=module -e \"import { rmSync } from 'node:fs'; rmSync('dist', { recursive: true, force: true })\""
   },
   "devDependencies": {

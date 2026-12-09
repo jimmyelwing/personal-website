@@ -256,7 +256,8 @@ a:focus-visible,
   text-underline-offset: 0.22em;
 }
 
-.site-nav a[aria-current="page"] {
+.site-nav a[aria-current="page"],
+.site-nav a[aria-current="location"] {
   color: var(--text);
   text-decoration: underline;
   text-decoration-thickness: 2px;
@@ -644,16 +645,25 @@ a:focus-visible,
 }
 
 .prose blockquote {
-  margin-left: 0;
-  padding-left: 1em;
-  border-left: 2px solid var(--lines);
-  color: var(--text-muted);
+  padding-inline-start: 1em;
+  border-inline-start: 2px solid var(--color-accent);
+  font-size: 1.08em;
+  line-height: 1.5;
+}
+
+.prose blockquote > :first-child {
+  margin-block-start: 0;
+}
+
+.prose blockquote > :last-child {
+  margin-block-end: 0;
 }
 
 .prose hr {
+  width: 3em;
+  margin: var(--space-lg) auto;
   border: 0;
-  border-top: 1px solid var(--lines);
-  margin: 2.2em 0;
+  border-top: 1px solid var(--color-accent);
 }
 
 .prose .table-wrap {

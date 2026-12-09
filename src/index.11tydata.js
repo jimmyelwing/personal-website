@@ -4,7 +4,8 @@ export default {
     size: 1,
     alias: "lang",
   },
-  permalink: (data) => (data.lang === "en" ? "/en/" : "/"),
+  routeKey: "home",
+  permalink: (data) => data.routes[data.routeKey][data.lang],
   eleventyComputed: {
     description: (data) => data.copy[data.lang].site.description,
   },

@@ -1,14 +1,15 @@
 {% set currentLang = lang or "sv" %}
 {% set t = copy[currentLang] %}
 {% set is404 = page.url == "/404.html" %}
-{% if i18nKey %}
-  {% set alternateUrl = collections.posts | alternatePostUrl(i18nKey, t.otherLang, page.url | swapLocalePath(t.otherLang)) %}
-  {% set hrefSv = collections.posts | alternatePostUrl(i18nKey, "sv", page.url | swapLocalePath("sv")) %}
-  {% set hrefEn = collections.posts | alternatePostUrl(i18nKey, "en", page.url | swapLocalePath("en")) %}
-{% else %}
-  {% set alternateUrl = page.url | swapLocalePath(t.otherLang) %}
-  {% set hrefSv = page.url | swapLocalePath("sv") %}
-  {% set hrefEn = page.url | swapLocalePath("en") %}
+{% set equivalents = false %}
+{% if routeKey %}
+  {% set equivalents = routes[routeKey] %}
+{% elif i18nKey %}
+  {% set equivalents = collections.posts | postTranslations(i18nKey) %}
+{% endif %}
+{% set alternateUrl = false %}
+{% if equivalents %}
+  {% set alternateUrl = equivalents[t.otherLang] %}
 {% endif %}
 {% if title %}
   {% set documentTitle = title + " · " + site.name %}
@@ -45,7 +46,7 @@
   <meta property="og:type" content="{{ "article" if layout == "layouts/post.njk" else "website" }}">
   <meta property="og:site_name" content="{{ site.name }}">
   <meta property="og:locale" content="{{ ogLocale }}">
-  {% if not is404 %}
+  {% if alternateUrl %}
   <meta property="og:locale:alternate" content="{{ ogLocaleAlt }}">
   {% endif %}
   {% if layout == "layouts/post.njk" and page.date %}
@@ -56,11 +57,14 @@
   <meta name="twitter:title" content="{{ documentTitle }}">
   <meta name="twitter:description" content="{{ description or t.site.description }}">
   <link rel="canonical" href="{{ site.url }}{{ canonicalPath }}">
+  {% if alternateUrl %}
+  {% for locale in locales %}
+  <link rel="alternate" hreflang="{{ locale }}" href="{{ site.url }}{{ equivalents[locale] | url }}">
+  {% endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ equivalents.sv | url }}">
+  {% endif %}
   {% if not is404 %}
-  <link rel="alternate" hreflang="sv" href="{{ site.url }}{{ hrefSv | url }}">
-  <link rel="alternate" hreflang="en" href="{{ site.url }}{{ hrefEn | url }}">
-  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ hrefSv | url }}">
-  <link rel="alternate" type="application/atom+xml" title="{{ t.thoughts.heading }}" href="{{ '/feed.xml' | localePath(currentLang) | url }}">
+  <link rel="alternate" type="application/atom+xml" title="{{ t.thoughts.heading }}" href="{{ routes.feed[currentLang] | url }}">
   {% endif %}
   <link rel="me" href="{{ site.links.email }}">
   <link rel="me" href="{{ site.links.linkedin }}">
@@ -76,21 +80,21 @@
   <a class="skip-link" href="#main">{{ t.nav.skip }}</a>
 
   <header class="site-header">
-    <a class="brand" href="{{ '/' | localePath(currentLang) | url }}" translate="no">{{ site.name }}</a>
+    <a class="brand" href="{{ routes.home[currentLang] | url }}" translate="no">{{ site.name }}</a>
     <nav class="site-nav" aria-label="{{ t.nav.ariaLabel }}">
       <ul class="site-nav-list">
         <li>
-          <a href="{{ '/' | localePath(currentLang) | url }}" {% if page.url == ('/' | localePath(currentLang)) %}aria-current="page"{% endif %}>{{ t.nav.home }}</a>
+          <a href="{{ routes.home[currentLang] | url }}" {% if routeKey == "home" %}aria-current="page"{% endif %}>{{ t.nav.home }}</a>
         </li>
         <li>
-          <a href="{{ '/about/' | localePath(currentLang) | url }}" {% if page.url == ('/about/' | localePath(currentLang)) %}aria-current="page"{% endif %}>{{ t.nav.about }}</a>
+          <a href="{{ routes.cv[currentLang] | url }}" {% if routeKey == "cv" %}aria-current="page"{% endif %}>{{ t.nav.about }}</a>
         </li>
         <li>
-          <a href="{{ '/thoughts/' | localePath(currentLang) | url }}" {% if ('/thoughts/' | localePath(currentLang)) in page.url %}aria-current="page"{% endif %}>{{ t.nav.thoughts }}</a>
+          <a href="{{ routes.thoughts[currentLang] | url }}" {% if routeKey == "thoughts" %}aria-current="page"{% elif routes.thoughts[currentLang] in page.url %}aria-current="location"{% endif %}>{{ t.nav.thoughts }}</a>
         </li>
       </ul>
       <ul class="site-nav-list">
-        {% if not is404 %}
+        {% if alternateUrl %}
         <li>
           <a class="lang-switch" href="{{ alternateUrl | url }}" hreflang="{{ t.otherLang }}"><span lang="{{ t.otherLang }}">{{ t.otherLangLabel }}</span><span class="visually-hidden">, {{ t.nav.langSwitchHint }}</span></a>
         </li>
@@ -128,7 +132,7 @@
           <li><a href="{{ site.links.github }}" rel="me external noopener">GitHub</a></li>
           {% endif %}
           {% if not is404 %}
-          <li><a href="{{ '/feed.xml' | localePath(currentLang) | url }}" rel="alternate" type="application/atom+xml">{{ t.footer.feed }}</a></li>
+          <li><a href="{{ routes.feed[currentLang] | url }}" rel="alternate" type="application/atom+xml">{{ t.footer.feed }}</a></li>
           {% endif %}
         </ul>
       </nav>

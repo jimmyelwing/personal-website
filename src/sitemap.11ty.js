@@ -1,12 +1,5 @@
 import { absoluteUrl, isoDateTime, xmlEscape } from "../lib/markup.js";
 
-const pages = ["/", "/about/", "/thoughts/"];
-
-function localePath(path, lang) {
-  if (lang === "en") return path === "/" ? "/en/" : `/en${path}`;
-  return path;
-}
-
 export const data = {
   permalink: "/sitemap.xml",
   eleventyExcludeFromCollections: true,
@@ -14,10 +7,12 @@ export const data = {
 
 export function render(data) {
   const entries = [];
+  const routes = data.routes || {};
 
-  for (const lang of data.locales || ["sv", "en"]) {
-    for (const path of pages) {
-      entries.push({ url: localePath(path, lang) });
+  for (const page of Object.values(routes)) {
+    for (const url of Object.values(page)) {
+      if (url.endsWith(".xml")) continue;
+      entries.push({ url });
     }
   }
 

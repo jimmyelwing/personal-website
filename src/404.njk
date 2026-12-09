@@ -13,8 +13,8 @@ robots: noindex
     <p class="lede" lang="en">{{ copy.en.notFound.lede }}</p>
   </header>
   <p>
-    <a href="{{ '/' | url }}">{{ copy.sv.notFound.home }}</a>
+    <a href="{{ routes.home.sv | url }}">{{ copy.sv.notFound.home }}</a>
     <span aria-hidden="true"> · </span>
-    <a href="{{ '/en/' | url }}" lang="en">{{ copy.en.notFound.home }}</a>
+    <a href="{{ routes.home.en | url }}" lang="en">{{ copy.en.notFound.home }}</a>
   </p>
 </div>

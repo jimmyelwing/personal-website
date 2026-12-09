@@ -13,7 +13,8 @@
 ## Templates (Nunjucks / Eleventy)
 - One layout responsibility per include.
 - Pass content through `{% block %}` / `{{ content | safe }}` rather than duplicating chrome.
-- Front matter on posts: `title`, `description`, `date`, `lang` (`sv`|`en`), `i18nKey` (shared across translations), `permalink`. Optional `draft: true` shows the post in `npm run serve` only.
+- Fixed pages set `routeKey` and read URLs from `src/_data/routes.json`.
+- Front matter on posts: `title`, `description`, `date`, `lang` (`sv`|`en`), `i18nKey` (shared across translations), `permalink` (translated slug under `/tankar/` or `/en/thoughts/`). Optional `draft: true` shows the post in `npm run serve` only.
 
 ## CSS
 - Mobile-first.

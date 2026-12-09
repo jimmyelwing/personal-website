@@ -6,7 +6,7 @@ export const data = {
     size: 1,
     alias: "lang",
   },
-  permalink: (data) => (data.lang === "en" ? "/en/feed.xml" : "/feed.xml"),
+  permalink: (data) => data.routes.feed[data.lang],
   eleventyExcludeFromCollections: true,
 };
 
@@ -14,8 +14,8 @@ export function render(data) {
   const lang = data.lang === "en" ? "en" : "sv";
   const t = data.copy[lang];
   const posts = (data.collections.posts || []).filter((post) => (post.data.lang || "sv") === lang);
-  const homePath = lang === "en" ? "/en/" : "/";
-  const feedPath = lang === "en" ? "/en/feed.xml" : "/feed.xml";
+  const homePath = data.routes.home[lang];
+  const feedPath = data.routes.feed[lang];
   const updated = posts.length ? isoDateTime(posts[0].date) : isoDateTime(new Date());
 
   const entries = posts

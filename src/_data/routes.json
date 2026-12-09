@@ -1,0 +1,6 @@
+{
+  "home": { "sv": "/", "en": "/en/" },
+  "cv": { "sv": "/cv/", "en": "/en/cv/" },
+  "thoughts": { "sv": "/tankar/", "en": "/en/thoughts/" },
+  "feed": { "sv": "/feed.xml", "en": "/en/feed.xml" }
+}

@@ -13,7 +13,7 @@ layout: layouts/base.njk
     {% endfor %}
     <p class="intro-aside">{{ home.editorial }}</p>
     <ul class="intro-links">
-      <li><a href="{{ '/about/' | localePath(lang) | url }}">{{ home.cvLink }}</a></li>
+      <li><a href="{{ routes.cv[lang] | url }}">{{ home.cvLink }}</a></li>
       <li><a href="{{ site.links.email }}">{{ home.contactLink }}</a></li>
     </ul>
   </div>

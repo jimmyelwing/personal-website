@@ -1,20 +1,6 @@
 import fs from "node:fs";
 import { absoluteUrl, isoDateTime } from "./lib/markup.js";
 
-function localePath(path, lang) {
-  const normalized = path.startsWith("/") ? path : `/${path}`;
-  if (lang === "en") {
-    return normalized === "/" ? "/en/" : `/en${normalized}`;
-  }
-  return normalized;
-}
-
-function swapLocalePath(url, targetLang) {
-  const path = url || "/";
-  const withoutEn = path.replace(/^\/en(?=\/|$)/, "") || "/";
-  return localePath(withoutEn, targetLang);
-}
-
 const fontFiles = [
   "source-serif-4-latin-wght-normal.woff2",
   "source-serif-4-latin-wght-italic.woff2",
@@ -218,9 +204,6 @@ export default function (eleventyConfig) {
     return `<script type="application/ld+json">${json}</script>`;
   });
 
-  eleventyConfig.addFilter("localePath", localePath);
-  eleventyConfig.addFilter("swapLocalePath", swapLocalePath);
-
   eleventyConfig.addFilter("readableDate", (dateObj, lang = "sv") => {
     if (!dateObj) return "";
     const locale = lang === "en" ? "en-GB" : "sv-SE";
@@ -252,12 +235,15 @@ export default function (eleventyConfig) {
     };
   });
 
-  eleventyConfig.addFilter("alternatePostUrl", (posts, i18nKey, targetLang, fallback) => {
-    if (!i18nKey) return fallback;
-    const match = (posts || []).find(
-      (post) => post.data.i18nKey === i18nKey && (post.data.lang || "sv") === targetLang
-    );
-    return match ? match.url : fallback;
+  eleventyConfig.addFilter("postTranslations", (posts, i18nKey) => {
+    const equivalents = {};
+    if (!i18nKey) return equivalents;
+    for (const post of posts || []) {
+      if (post.data.i18nKey === i18nKey) {
+        equivalents[post.data.lang || "sv"] = post.url;
+      }
+    }
+    return equivalents;
   });
 
   return {
