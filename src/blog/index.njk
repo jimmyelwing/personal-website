@@ -1,0 +1,21 @@
+---
+layout: layouts/base.njk
+---
+<div class="page">
+  <header class="page-header">
+    <h1>{{ copy[lang].thoughts.heading }}</h1>
+    <p class="lede">{{ copy[lang].thoughts.lede }}</p>
+  </header>
+
+  {% set langPosts = collections.posts | postsForLang(lang) %}
+  {% if langPosts.length %}
+  <ul class="post-list">
+    {% for post in langPosts %}
+    {% set postHeading = "h2" %}
+    {% include "post-list-item.njk" %}
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="empty-state">{{ copy[lang].thoughts.empty }}</p>
+  {% endif %}
+</div>

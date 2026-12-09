@@ -1,0 +1,16 @@
+{
+  "name": "personal-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personlig hemsida – CV, thoughts, deploy till GitHub Pages",
+  "scripts": {
+    "build": "npm run clean && eleventy",
+    "serve": "eleventy --serve",
+    "clean": "node --input-type=module -e \"import { rmSync } from 'node:fs'; rmSync('dist', { recursive: true, force: true })\""
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2",
+    "@fontsource-variable/source-serif-4": "^5.3.2"
+  }
+}

@@ -1,0 +1,10 @@
+<li>
+  <a href="{{ post.url | url }}">
+    {% if postHeading == "h3" %}
+    <h3 class="post-list-title">{{ post.data.title }}{% if post.data.draft %} <span class="draft-flag">({{ copy[lang].thoughts.draft }})</span>{% endif %}</h3>
+    {% else %}
+    <h2 class="post-list-title">{{ post.data.title }}{% if post.data.draft %} <span class="draft-flag">({{ copy[lang].thoughts.draft }})</span>{% endif %}</h2>
+    {% endif %}
+    <time datetime="{{ post.date | isoDate }}">{{ post.date | readableDate(lang) }}</time>
+  </a>
+</li>

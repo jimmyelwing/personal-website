@@ -1,0 +1,93 @@
+---
+layout: layouts/base.njk
+---
+<div class="page about">
+  <header class="page-header">
+    <h1>{{ copy[lang].about.documentTitle }}</h1>
+    <p class="lede">{{ copy[lang].site.title }} · {{ copy[lang].site.location }}</p>
+  </header>
+
+  <div class="about-prose">
+    {% for paragraph in copy[lang].about.intro %}
+    <p>{{ paragraph }}</p>
+    {% endfor %}
+  </div>
+
+  <section aria-labelledby="experience-heading">
+    <h2 id="experience-heading" class="section-label">{{ copy[lang].about.experienceHeading }}</h2>
+    <ul class="cv-list">
+      {% for group in copy[lang].about.roles | groupByOrg %}
+      <li>
+        <h3 class="cv-org">{{ group.org }}{% if group.span %} <span class="cv-period"><span class="meta-sep" aria-hidden="true">·</span>{{ group.span }}</span>{% endif %}</h3>
+        <ul class="cv-roles{% if group.span %} cv-roles-thread{% endif %}">
+          {% for role in group.roles %}
+          <li>
+            <p class="cv-line">
+              <span class="cv-role">{{ role.title }}</span>
+              <span class="cv-period"><span class="meta-sep" aria-hidden="true">·</span>{{ role.period }}</span>
+            </p>
+            {% if role.body %}
+            <p>{{ role.body }}</p>
+            {% endif %}
+          </li>
+          {% endfor %}
+        </ul>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  {% if copy[lang].about.also and copy[lang].about.also.length %}
+  <section aria-labelledby="alongside-heading">
+    <h2 id="alongside-heading" class="section-label">{{ copy[lang].about.alsoHeading }}</h2>
+    <ul class="cv-list">
+      {% for group in copy[lang].about.also | groupByOrg %}
+      <li>
+        <h3 class="cv-org">
+          {% if group.url %}
+          <a href="{{ group.url }}" rel="external noopener">{{ group.org }}</a>
+          {% else %}
+          {{ group.org }}
+          {% endif %}
+        </h3>
+        <ul class="cv-roles">
+          {% for item in group.roles %}
+          <li>
+            <p class="cv-line">
+              <span class="cv-role">{{ item.title }}</span>
+              {% if item.period %}
+              <span class="cv-period"><span class="meta-sep" aria-hidden="true">·</span>{{ item.period }}</span>
+              {% endif %}
+            </p>
+            {% if item.body %}
+            <p>{{ item.body }}</p>
+            {% endif %}
+          </li>
+          {% endfor %}
+        </ul>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  {% if copy[lang].about.languages %}
+  <section aria-labelledby="languages-heading">
+    <h2 id="languages-heading" class="section-label">{{ copy[lang].about.languagesHeading }}</h2>
+    <p>{{ copy[lang].about.languages }}</p>
+  </section>
+  {% endif %}
+
+  <section aria-labelledby="contact-heading">
+    <h2 id="contact-heading" class="section-label">{{ copy[lang].about.contactHeading }}</h2>
+    <address class="contact-block">
+      <ul class="contact-list">
+        <li><a href="{{ site.links.email }}" rel="me">{{ site.email }}</a></li>
+        <li><a href="{{ site.links.linkedin }}" rel="me external noopener">LinkedIn</a></li>
+        {% if site.links.github and site.links.github != "https://github.com/" %}
+        <li><a href="{{ site.links.github }}" rel="me external noopener">GitHub</a></li>
+        {% endif %}
+      </ul>
+    </address>
+  </section>
+</div>

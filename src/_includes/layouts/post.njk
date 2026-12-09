@@ -1,0 +1,38 @@
+---
+layout: layouts/base.njk
+---
+<article class="page post">
+  <header class="post-header">
+    <h1>{{ title }}</h1>
+    <p class="post-meta">
+      <time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate(lang) }}</time>
+      {% if draft %}
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span class="draft-flag">{{ copy[lang].thoughts.draft }}</span>
+      {% endif %}
+    </p>
+  </header>
+  <div class="prose">
+    {{ content | safe }}
+  </div>
+  {% set neighbors = collections.posts | adjacentInLang(page.url, lang) %}
+  {% if neighbors.older or neighbors.newer %}
+  <nav class="post-pager" aria-label="{{ copy[lang].thoughts.moreLabel }}">
+    {% if neighbors.older %}
+    <a href="{{ neighbors.older.url | url }}" rel="prev">
+      <span class="post-pager-kicker">{{ copy[lang].thoughts.older }}</span>
+      <span class="post-pager-title">{{ neighbors.older.data.title }}</span>
+    </a>
+    {% endif %}
+    {% if neighbors.newer %}
+    <a href="{{ neighbors.newer.url | url }}" rel="next">
+      <span class="post-pager-kicker">{{ copy[lang].thoughts.newer }}</span>
+      <span class="post-pager-title">{{ neighbors.newer.data.title }}</span>
+    </a>
+    {% endif %}
+  </nav>
+  {% endif %}
+  <p class="back-link">
+    <a href="{{ '/thoughts/' | localePath(lang) | url }}">{{ copy[lang].thoughts.back }}</a>
+  </p>
+</article>

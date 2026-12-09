@@ -1,0 +1,11 @@
+{
+  "name": "Jimmy Sirén Elwing",
+  "shortName": "Jimmy",
+  "url": "https://example.com",
+  "email": "jimmy@jimmyelwing.se",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/jimmyelwing/",
+    "github": "https://github.com/jimmyelwing",
+    "email": "mailto:jimmy@jimmyelwing.se"
+  }
+}

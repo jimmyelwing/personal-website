@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+.cache/
+.env
+.env.*
+
+# Cursor, lokal agentstatus. Följer inte med till GitHub.
+.cursor/
+.cursorRules
