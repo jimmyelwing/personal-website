@@ -165,6 +165,7 @@ export default function (eleventyConfig) {
       sameAs.push(site.links.github);
     }
 
+    const ogImage = absoluteUrl(site.url, "/assets/og-image.png");
     const person = {
       "@type": "Person",
       "@id": personId,
@@ -172,6 +173,7 @@ export default function (eleventyConfig) {
       jobTitle: t.site.title,
       email: site.email,
       url: absoluteUrl(site.url, homePath),
+      image: ogImage,
       homeLocation: { "@type": "Place", name: t.site.location },
       knowsLanguage: ["sv", "en"],
       sameAs,
@@ -186,6 +188,7 @@ export default function (eleventyConfig) {
         datePublished: page?.date ? isoDateTime(page.date) : undefined,
         inLanguage: lang,
         url: pageUrl,
+        image: ogImage,
         mainEntityOfPage: pageUrl,
         author: { "@id": personId },
       });
@@ -195,6 +198,7 @@ export default function (eleventyConfig) {
         name: site.name,
         description: data.description || t.site.description,
         url: absoluteUrl(site.url, homePath),
+        image: ogImage,
         inLanguage: ["sv", "en"],
         author: { "@id": personId },
       });

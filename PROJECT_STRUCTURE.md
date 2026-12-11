@@ -26,11 +26,14 @@ personal-website/
       post-list-item.njk
     css/
       site.css                 # Responsive reading layout, light/dark accent palette, self-hosted Source Serif 4
+    assets/
+      og-image.png             # Open Graph / Twitter share image (1200×630); regenerate on name/title/domain change
     favicon.svg
     CNAME                        # Custom domain, copied to dist/CNAME
     feed.11ty.js               # /feed.xml and /en/feed.xml
     sitemap.11ty.js            # /sitemap.xml
-    robots.11ty.js             # /robots.txt
+    robots.11ty.js             # /robots.txt (+ pointer to llms.txt)
+    llms.11ty.js               # /llms.txt for AI agents; keep in sync with routes/identity
     404.njk / 404.11tydata.js  # Bilingual 404, noindex
     index.njk / index.11tydata.js    # Current work first, past team leadership, editorial note, CV/email and nonempty writing list
     about.njk / about.11tydata.js    # CV page; public URLs /cv/ and /en/cv/

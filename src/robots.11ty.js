@@ -6,5 +6,6 @@ export const data = {
 };
 
 export function render(data) {
-  return `User-agent: *\nAllow: /\n\nSitemap: ${absoluteUrl(data.site.url, "/sitemap.xml")}\n`;
+  const origin = data.site.url;
+  return `User-agent: *\nAllow: /\n\nSitemap: ${absoluteUrl(origin, "/sitemap.xml")}\n# LLM context: ${absoluteUrl(origin, "/llms.txt")}\n`;
 }
