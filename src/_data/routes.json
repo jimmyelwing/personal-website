@@ -2,6 +2,7 @@
   "home": { "sv": "/", "en": "/en/" },
   "cv": { "sv": "/cv/", "en": "/en/cv/" },
   "thoughts": { "sv": "/tankar/", "en": "/en/thoughts/" },
+  "now": { "sv": "/nu/", "en": "/en/now/" },
   "links": { "sv": "/lankar/", "en": "/en/links/" },
   "feed": { "sv": "/feed.xml", "en": "/en/feed.xml" }
 }

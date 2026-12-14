@@ -38,6 +38,27 @@ export default {
       linksLink: "Mina länkar",
       writingLabel: "Tankar",
     },
+    now: {
+      documentTitle: "Nu",
+      description: "Vad Jimmy Sirén Elwing arbetar med och lär sig just nu.",
+      lede: "En kort ögonblicksbild — avsiktligt lätt att hålla aktuell.",
+      updated: "Uppdaterad december 2026",
+      writingLink: "Till tankar",
+      sections: [
+        {
+          heading: "Arbete",
+          body: "På Liseberg bygger jag .NET-system för gäster och medarbetare, med ansvar för arkitektur och för hur teamet använder AI i utvecklingsarbetet.",
+        },
+        {
+          heading: "Experiment och lärande",
+          body: "Jag provar hur AI-agenter kan hjälpa till med praktiska utvecklingsuppgifter och vad som faktiskt underlättar arbetet.",
+        },
+        {
+          heading: "Skrivande",
+          body: "Jag bygger ut den här sajten som min plats på nätet och skriver om teknik, team och hur arbetet blir gjort.",
+        },
+      ],
+    },
     links: {
       documentTitle: "Länkar",
       description: "Offentliga profiler och publikationer för Jimmy Sirén Elwing.",
@@ -129,6 +150,7 @@ export default {
     },
     footer: {
       email: "E-post",
+      now: "Nu",
       links: "Länkar",
       feed: "RSS",
       ariaLabel: "Sidfot",
@@ -176,6 +198,27 @@ export default {
       contactLink: "Email me",
       linksLink: "My links",
       writingLabel: "Thoughts",
+    },
+    now: {
+      documentTitle: "Now",
+      description: "What Jimmy Sirén Elwing is working on and learning right now.",
+      lede: "A short snapshot — meant to be easy to keep current.",
+      updated: "Updated December 2026",
+      writingLink: "To thoughts",
+      sections: [
+        {
+          heading: "Work",
+          body: "At Liseberg I build .NET systems for guests and staff, with responsibility for architecture and for how the team uses AI in software development.",
+        },
+        {
+          heading: "Experiments and learning",
+          body: "I’m trying out how AI agents can help with practical development work, and which approaches actually make the job easier.",
+        },
+        {
+          heading: "Writing",
+          body: "I’m developing this site as my place on the internet and writing about technology, teams, and how the work gets done.",
+        },
+      ],
     },
     links: {
       documentTitle: "Links",
@@ -267,6 +310,7 @@ export default {
     },
     footer: {
       email: "Email",
+      now: "Now",
       links: "Links",
       feed: "RSS",
       ariaLabel: "Footer",

@@ -17,6 +17,8 @@ export function render(data) {
   const cvSv = absoluteUrl(site.url, routes.cv.sv);
   const thoughts = absoluteUrl(site.url, routes.thoughts.en);
   const thoughtsSv = absoluteUrl(site.url, routes.thoughts.sv);
+  const now = absoluteUrl(site.url, routes.now.en);
+  const nowSv = absoluteUrl(site.url, routes.now.sv);
   const links = absoluteUrl(site.url, routes.links.en);
   const linksSv = absoluteUrl(site.url, routes.links.sv);
   const feed = absoluteUrl(site.url, routes.feed.en);
@@ -45,6 +47,8 @@ ${site.name} is a ${en.site.title.toLowerCase()} in ${en.site.location}. The sit
 - [CV (Swedish)](${cvSv}): Same content in Swedish
 - [Thoughts (English)](${thoughts}): Writing index
 - [Thoughts (Swedish)](${thoughtsSv}): Writing index in Swedish
+- [Now (English)](${now}): Current focus and learning
+- [Now (Swedish)](${nowSv}): Same snapshot in Swedish
 - [Links (English)](${links}): Public profiles and publications
 - [Links (Swedish)](${linksSv}): Same directory in Swedish
 

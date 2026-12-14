@@ -134,6 +134,7 @@
       <nav aria-label="{{ t.footer.ariaLabel }}">
         <ul class="footer-links">
           <li><a href="{{ site.links.email }}" rel="me">{{ t.footer.email }}</a></li>
+          <li><a href="{{ routes.now[currentLang] | url }}" {% if routeKey == "now" %}aria-current="page"{% endif %}>{{ t.footer.now }}</a></li>
           <li><a href="{{ routes.links[currentLang] | url }}" {% if routeKey == "links" %}aria-current="page"{% endif %}>{{ t.footer.links }}</a></li>
           <li><a href="{{ site.links.linkedin }}" rel="me external noopener">LinkedIn</a></li>
           {% if site.links.github and site.links.github != "https://github.com/" %}

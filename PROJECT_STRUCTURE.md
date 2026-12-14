@@ -39,6 +39,7 @@ personal-website/
     404.njk / 404.11tydata.js  # Bilingual 404, noindex
     index.njk / index.11tydata.js    # Identity lede, current work, leadership, editorial note, CV/links/email, writing list
     about.njk / about.11tydata.js    # CV page; public URLs /cv/ and /en/cv/
+    now.njk / now.11tydata.js        # Current focus snapshot; /nu/ and /en/now/
     links.njk / links.11tydata.js    # Public profiles directory; /lankar/ and /en/links/
     blog/
       index.njk / index.11tydata.js   # Public URLs: /tankar/ and /en/thoughts/
@@ -49,8 +50,8 @@ personal-website/
 ```
 
 ## Languages
-- Swedish at `/`, `/cv/`, `/tankar/`, `/lankar/`
-- English at `/en/`, `/en/cv/`, `/en/thoughts/`, `/en/links/`
+- Swedish at `/`, `/cv/`, `/tankar/`, `/nu/`, `/lankar/`
+- English at `/en/`, `/en/cv/`, `/en/thoughts/`, `/en/now/`, `/en/links/`
 - Fixed pages take their URLs from `src/_data/routes.json` via `routeKey`
 - Pair translated posts with the same `i18nKey` in front matter; language switch and hreflang only appear when both versions exist
 - `draft: true` is included in `npm run serve` and omitted from `npm run build`

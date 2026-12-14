@@ -23,7 +23,8 @@ Writes the finished files to `dist/`.
 |------|--------|
 | Name, email, LinkedIn, GitHub | [`src/_data/site.json`](src/_data/site.json) |
 | Copy (sv/en) | [`src/_data/copy.js`](src/_data/copy.js) |
-| Fixed page URLs | [`src/_data/routes.json`](src/_data/routes.json) — `/`, `/cv/`, `/tankar/`, `/lankar/` and their `/en/` counterparts |
+| Fixed page URLs | [`src/_data/routes.json`](src/_data/routes.json) — `/`, `/cv/`, `/tankar/`, `/nu/`, `/lankar/` and their `/en/` counterparts |
+| Update “Now” | Edit `now` in [`src/_data/copy.js`](src/_data/copy.js) (sv + en), including the `updated` line |
 | New blog post | `src/blog/posts/*.md` with `title`, `description`, `date`, `lang`, a shared `i18nKey`, and a language-specific `permalink`. The layout comes from `posts.json` |
 | Draft | `draft: true` in front matter — shown by `npm run serve`, omitted from `npm run build` |
 | Feed | `/feed.xml` (Swedish) and `/en/feed.xml` (English) |
