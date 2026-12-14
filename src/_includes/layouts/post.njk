@@ -9,6 +9,9 @@ layout: layouts/base.njk
       {% if draft %}
       <span class="meta-sep" aria-hidden="true">·</span>
       <span class="draft-flag">{{ copy[lang].thoughts.draft }}</span>
+      {% elif page.date | isFutureDate %}
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span class="draft-flag">{{ copy[lang].thoughts.scheduled }}</span>
       {% endif %}
     </p>
   </header>

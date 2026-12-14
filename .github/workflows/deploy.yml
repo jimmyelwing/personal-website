@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Rebuild daily so posts with a future `date` go live without a manual push.
+  schedule:
+    - cron: "15 5 * * *"
 
 permissions:
   contents: read

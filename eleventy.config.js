@@ -41,7 +41,17 @@ export default function (eleventyConfig) {
   }
 
   eleventyConfig.addPreprocessor("drafts", "md", (data) => {
-    if (data.draft && process.env.ELEVENTY_RUN_MODE === "build") return false;
+    // Production only: omit drafts and posts dated in the future.
+    // Local `serve` still shows them so you can preview scheduled writing.
+    if (process.env.ELEVENTY_RUN_MODE !== "build") return;
+    if (data.draft) return false;
+    if (!data.date) return;
+    const when = data.date instanceof Date ? new Date(data.date) : new Date(data.date);
+    if (Number.isNaN(when.getTime())) return;
+    const publishDay = new Date(when.getFullYear(), when.getMonth(), when.getDate());
+    const today = new Date();
+    const todayDay = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+    if (publishDay > todayDay) return false;
   });
 
   eleventyConfig.amendLibrary("md", (mdLib) => {
@@ -254,6 +264,16 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("isoDate", (dateObj) => {
     if (!dateObj) return "";
     return isoDateTime(dateObj).slice(0, 10);
+  });
+
+  eleventyConfig.addFilter("isFutureDate", (dateObj) => {
+    if (!dateObj) return false;
+    const when = dateObj instanceof Date ? new Date(dateObj) : new Date(dateObj);
+    if (Number.isNaN(when.getTime())) return false;
+    const publishDay = new Date(when.getFullYear(), when.getMonth(), when.getDate());
+    const today = new Date();
+    const todayDay = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+    return publishDay > todayDay;
   });
 
   eleventyConfig.addFilter("isoDateTime", (dateObj) => (dateObj ? isoDateTime(dateObj) : ""));

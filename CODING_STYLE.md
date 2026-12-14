@@ -14,7 +14,7 @@
 - One layout responsibility per include.
 - Pass content through `{% block %}` / `{{ content | safe }}` rather than duplicating chrome.
 - Fixed pages set `routeKey` and read URLs from `src/_data/routes.json`.
-- Front matter on posts: `title`, `description`, `date`, `lang` (`sv`|`en`), `i18nKey` (shared across translations), `permalink` (translated slug under `/tankar/` or `/en/thoughts/`). Optional `draft: true` shows the post in `npm run serve` only.
+- Front matter on posts: `title`, `description`, `date`, `lang` (`sv`|`en`), `i18nKey` (shared across translations), `permalink` (translated slug under `/tankar/` or `/en/thoughts/`). Optional `draft: true` shows the post in `npm run serve` only (omitted from production). A `date` in the future is also omitted from production builds and appears after the next deploy on/after that day (daily scheduled rebuild in Actions).
 
 ## CSS
 - Mobile-first.

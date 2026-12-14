@@ -27,6 +27,7 @@ Writes the finished files to `dist/`.
 | Update “Now” | Edit `now` in [`src/_data/copy.js`](src/_data/copy.js) (sv + en), including the `updated` line |
 | New blog post | `src/blog/posts/*.md` with `title`, `description`, `date`, `lang`, a shared `i18nKey`, and a language-specific `permalink`. The layout comes from `posts.json` |
 | Draft | `draft: true` in front matter — shown by `npm run serve`, omitted from `npm run build` |
+| Scheduled post | Set `date` in the future (no `draft`) — previewed locally; omitted from production until that day. A daily GitHub Actions rebuild publishes it without an extra push |
 | Feed | `/feed.xml` (Swedish) and `/en/feed.xml` (English) |
 
 Languages: Swedish at `/`, `/cv/`, `/tankar/`, `/nu/`, `/lankar/`; English under `/en/`. Switch with the link in the menu when a translation exists.
