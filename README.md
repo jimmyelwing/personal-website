@@ -29,7 +29,14 @@ Writes the finished files to `dist/`.
 | Draft | `draft: true` in front matter — shown by `npm run serve`, omitted from `npm run build` |
 | Feed | `/feed.xml` (Swedish) and `/en/feed.xml` (English) |
 
-Languages: Swedish at `/`, `/cv/`, `/tankar/`; English under `/en/`. Switch with the link in the menu when a translation exists.
+Languages: Swedish at `/`, `/cv/`, `/tankar/`, `/nu/`, `/lankar/`; English under `/en/`. Switch with the link in the menu when a translation exists.
+
+### After go-live (discoverability)
+
+1. [Google Search Console](https://search.google.com/search-console): verify the domain or URL prefix, then submit `https://jimmy.sirenelwing.se/sitemap.xml`.
+2. [Bing Webmaster Tools](https://www.bing.com/webmasters): add the site and submit the same sitemap.
+3. Point LinkedIn, GitHub, and other public profiles at `https://jimmy.sirenelwing.se`.
+4. Publish writing by removing `draft: true` from the post front matter, committing, and pushing `main`.
 
 ### Formatting a post
 

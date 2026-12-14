@@ -26,6 +26,13 @@ export default function (eleventyConfig) {
     eleventyConfig.addPassthroughCopy({ "src/CNAME": "CNAME" });
   }
 
+  // Google Search Console HTML-file verification (URL-prefix property).
+  for (const name of fs.readdirSync("src")) {
+    if (/^google[a-f0-9]+\.html$/i.test(name)) {
+      eleventyConfig.addPassthroughCopy({ [`src/${name}`]: name });
+    }
+  }
+
   const site = JSON.parse(fs.readFileSync(new URL("./src/_data/site.json", import.meta.url), "utf8"));
   if (String(site.url).includes("example.com")) {
     console.warn(

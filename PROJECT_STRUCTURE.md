@@ -31,6 +31,7 @@ personal-website/
     assets/
       og-image.png             # Open Graph / Twitter share image (1200×630); regenerate on name/title/domain change
     favicon.svg
+    google*.html                 # Search Console verification file(s), copied to dist root
     CNAME                        # Custom domain, copied to dist/CNAME
     feed.11ty.js               # /feed.xml and /en/feed.xml
     sitemap.11ty.js            # /sitemap.xml

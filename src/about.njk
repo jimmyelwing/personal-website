@@ -87,6 +87,7 @@ layout: layouts/base.njk
         {% if site.links.github and site.links.github != "https://github.com/" %}
         <li><a href="{{ site.links.github }}" rel="me external noopener">GitHub</a></li>
         {% endif %}
+        <li><a href="{{ routes.links[lang] | url }}">{{ copy[lang].footer.links }}</a></li>
       </ul>
     </address>
   </section>
