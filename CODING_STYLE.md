@@ -25,6 +25,7 @@
 - New blog post: add `src/blog/posts/slug.md` (and translation twin) with `lang` + matching `i18nKey`, then `npm run build`. The post layout comes from `src/blog/posts/posts.json`. Write the post yourself — do not publish AI-authored posts.
 - UI/page text: edit `src/_data/copy.js`.
 - Site-wide name/links: edit `src/_data/site.json` only.
+- Local agent briefs such as `PROMPT.txt`, and strategy notes under `docs/`, are gitignored — never commit them.
 - Custom domain: put the hostname in `src/CNAME` (copied to `dist/` when present).
 
 ## Discoverability

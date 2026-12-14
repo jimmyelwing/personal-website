@@ -179,27 +179,53 @@ export default function (eleventyConfig) {
       sameAs,
     };
 
-    const graph = [person];
+    const websiteId = `${absoluteUrl(site.url, homePath)}#website`;
+    const pageDescription = data.description || t.site.description;
+    const graph = [
+      person,
+      {
+        "@type": "WebSite",
+        "@id": websiteId,
+        name: site.name,
+        description: t.site.description,
+        url: absoluteUrl(site.url, homePath),
+        image: ogImage,
+        inLanguage: ["sv", "en"],
+        author: { "@id": personId },
+      },
+    ];
+
     if (data.layout === "layouts/post.njk") {
       graph.push({
         "@type": "BlogPosting",
         headline: data.title,
-        description: data.description || t.site.description,
+        description: pageDescription,
         datePublished: page?.date ? isoDateTime(page.date) : undefined,
         inLanguage: lang,
         url: pageUrl,
         image: ogImage,
         mainEntityOfPage: pageUrl,
+        isPartOf: { "@id": websiteId },
         author: { "@id": personId },
       });
-    } else {
+    } else if (data.routeKey === "cv") {
       graph.push({
-        "@type": "WebSite",
-        name: site.name,
-        description: data.description || t.site.description,
-        url: absoluteUrl(site.url, homePath),
-        image: ogImage,
-        inLanguage: ["sv", "en"],
+        "@type": "ProfilePage",
+        name: data.title || t.about.documentTitle,
+        description: pageDescription,
+        url: pageUrl,
+        inLanguage: lang,
+        isPartOf: { "@id": websiteId },
+        mainEntity: { "@id": personId },
+      });
+    } else if (data.routeKey !== "home") {
+      graph.push({
+        "@type": "WebPage",
+        name: data.title || site.name,
+        description: pageDescription,
+        url: pageUrl,
+        inLanguage: lang,
+        isPartOf: { "@id": websiteId },
         author: { "@id": personId },
       });
     }

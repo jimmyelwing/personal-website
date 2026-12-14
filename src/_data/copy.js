@@ -6,13 +6,14 @@ export default {
     site: {
       title: "Systemutvecklare",
       description:
-        "Jag bygger .NET-system för gäster och medarbetare på Liseberg. På Norion Bank ledde jag ett team av utvecklare och QA-testare.",
+        "Systemutvecklare i Göteborg. Jag bygger .NET-system, leder tekniskt arbete och skriver om hur teknik, team och organisationer möts.",
       location: "Göteborg",
     },
     nav: {
       home: "Hem",
       about: "CV",
       thoughts: "Tankar",
+      links: "Länkar",
       skip: "Hoppa till innehåll",
       ariaLabel: "Huvudmeny",
       langSwitchHint: "byt till engelska",
@@ -20,6 +21,7 @@ export default {
     },
     home: {
       heading: "Systemutveckling och tekniskt ledarskap",
+      lede: "Jag bygger system och dokumenterar vad jag lär mig längs vägen — om teknik, team och hur arbetet blir gjort.",
       experience: [
         {
           heading: "Mitt uppdrag i dag",
@@ -33,12 +35,23 @@ export default {
       editorial: "Vid sidan av systemutvecklingen är jag medgrundare och chefredaktör för den akademiska tidskriften Correspondences.",
       cvLink: "Läs mitt CV",
       contactLink: "Mejla mig",
+      linksLink: "Mina länkar",
       writingLabel: "Tankar",
+    },
+    links: {
+      documentTitle: "Länkar",
+      description: "Offentliga profiler och publikationer för Jimmy Sirén Elwing.",
+      lede: "Här samlar jag länkar till mina offentliga profiler och till det redaktionella arbetet.",
+      aliasNote:
+        "I akademiska sammanhang förekommer också namnformen Jimmy Elwing.",
+      profilesHeading: "Profiler",
+      publicationsHeading: "Publikationer",
+      correspondencesLabel: "Correspondences (tidskrift)",
     },
     about: {
       documentTitle: "CV",
       description:
-        "På Liseberg ansvarar jag för systemarkitektur och leder utvecklingsteamets arbete med AI. Tidigare ledde jag utvecklare och QA-testare på Norion Bank.",
+        "CV för Jimmy Sirén Elwing: systemutvecklare på Liseberg med ansvar för arkitektur och AI i teamet. Tidigare teamledare på Norion Bank.",
       intro: [
         "Jag har arbetat med .NET sedan 2018. På Liseberg ansvarar jag för arkitekturen i de system vi bygger tillsammans i teamet. Som teamledare på Norion Bank avgjorde jag vilka önskemål vi skulle ta vidare och i vilken ordning.",
         "Jag började som handläggare inom inkasso och gick sedan över till systemutveckling inom bank och finans. I dag bygger jag system på Liseberg i Göteborg, för gästerna som kommer dit för att ha roligt tillsammans och för kollegorna som får parken att fungera.",
@@ -116,6 +129,7 @@ export default {
     },
     footer: {
       email: "E-post",
+      links: "Länkar",
       feed: "RSS",
       ariaLabel: "Sidfot",
     },
@@ -131,13 +145,14 @@ export default {
     site: {
       title: "System Developer",
       description:
-        "I build .NET systems for guests and staff at Liseberg. At Norion Bank I led a team of developers and QA testers.",
+        "System developer in Gothenburg. I build .NET systems, lead technical work, and write about how technology, teams and organizations meet.",
       location: "Gothenburg",
     },
     nav: {
       home: "Home",
       about: "CV",
       thoughts: "Thoughts",
+      links: "Links",
       skip: "Skip to content",
       ariaLabel: "Main menu",
       langSwitchHint: "switch to Swedish",
@@ -145,6 +160,7 @@ export default {
     },
     home: {
       heading: "Software development and technical leadership",
+      lede: "I build systems and write down what I learn along the way — about technology, teams, and how the work gets done.",
       experience: [
         {
           heading: "My current role",
@@ -158,12 +174,22 @@ export default {
       editorial: "Alongside my work in software, I’m co-founder and editor-in-chief of the academic journal Correspondences.",
       cvLink: "Read my CV",
       contactLink: "Email me",
+      linksLink: "My links",
       writingLabel: "Thoughts",
+    },
+    links: {
+      documentTitle: "Links",
+      description: "Public profiles and publications for Jimmy Sirén Elwing.",
+      lede: "A short directory of my public profiles and editorial work.",
+      aliasNote: "In academic contexts the name Jimmy Elwing also appears.",
+      profilesHeading: "Profiles",
+      publicationsHeading: "Publications",
+      correspondencesLabel: "Correspondences (journal)",
     },
     about: {
       documentTitle: "CV",
       description:
-        "At Liseberg I’m responsible for system architecture and lead the development team’s work with AI. Previously I led developers and QA testers at Norion Bank.",
+        "CV for Jimmy Sirén Elwing: system developer at Liseberg, responsible for architecture and the team’s work with AI. Previously a team lead at Norion Bank.",
       intro: [
         "I’ve worked with .NET since 2018. At Liseberg I’m responsible for the architecture of the systems we build as a team. As a team lead at Norion Bank, I decided which requests we would take on and in what order.",
         "I started out as a collections officer before moving into software development in banking and finance. Today I build software at Liseberg in Gothenburg for the guests who come to have fun together and for my colleagues who keep the park running.",
@@ -241,6 +267,7 @@ export default {
     },
     footer: {
       email: "Email",
+      links: "Links",
       feed: "RSS",
       ariaLabel: "Footer",
     },

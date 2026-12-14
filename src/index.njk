@@ -5,6 +5,7 @@ layout: layouts/base.njk
   {% set home = copy[lang].home %}
   <div class="home-intro">
     <h1>{{ home.heading }}</h1>
+    <p class="lede">{{ home.lede }}</p>
     {% for item in home.experience %}
     <section>
       <h2>{{ item.heading }}</h2>
@@ -14,6 +15,7 @@ layout: layouts/base.njk
     <p class="intro-aside">{{ home.editorial }}</p>
     <ul class="intro-links">
       <li><a href="{{ routes.cv[lang] | url }}">{{ home.cvLink }}</a></li>
+      <li><a href="{{ routes.links[lang] | url }}">{{ home.linksLink }}</a></li>
       <li><a href="{{ site.links.email }}">{{ home.contactLink }}</a></li>
     </ul>
   </div>

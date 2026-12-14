@@ -328,6 +328,10 @@ a:focus-visible,
   font-style: italic;
 }
 
+.home-intro > .lede {
+  margin-bottom: var(--space-sm);
+}
+
 .section-label,
 .cv-period,
 .post-meta,

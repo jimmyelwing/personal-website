@@ -8,6 +8,11 @@ Desktop.ini
 .env
 .env.*
 
-# Cursor, lokal agentstatus. Följer inte med till GitHub.
 .cursor/
 .cursorRules
+
+PROMPT.txt
+PROMPT*.txt
+*.prompt.md
+
+docs/
