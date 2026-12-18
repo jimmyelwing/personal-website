@@ -64,8 +64,6 @@ export default {
       documentTitle: "Länkar",
       description: "Offentliga profiler och publikationer för Jimmy Sirén Elwing.",
       lede: "Här samlar jag länkar till mina offentliga profiler och till det redaktionella arbetet.",
-      aliasNote:
-        "I akademiska sammanhang förekommer också namnformen Jimmy Elwing.",
       profilesHeading: "Profiler",
       publicationsHeading: "Publikationer",
       correspondencesLabel: "Correspondences (tidskrift)",
@@ -227,7 +225,6 @@ export default {
       documentTitle: "Links",
       description: "Public profiles and publications for Jimmy Sirén Elwing.",
       lede: "A short directory of my public profiles and editorial work.",
-      aliasNote: "In academic contexts the name Jimmy Elwing also appears.",
       profilesHeading: "Profiles",
       publicationsHeading: "Publications",
       correspondencesLabel: "Correspondences (journal)",
