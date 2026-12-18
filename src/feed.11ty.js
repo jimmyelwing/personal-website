@@ -37,7 +37,7 @@ export function render(data) {
 
   return `<?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="${lang}">
-  <title>${xmlEscape(`${data.site.name} — ${t.thoughts.heading}`)}</title>
+  <title>${xmlEscape(`${data.site.name} · ${t.thoughts.heading}`)}</title>
   <subtitle>${xmlEscape(t.thoughts.lede)}</subtitle>
   <link href="${xmlEscape(absoluteUrl(data.site.url, feedPath))}" rel="self"/>
   <link href="${xmlEscape(absoluteUrl(data.site.url, homePath))}" rel="alternate"/>

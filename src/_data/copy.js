@@ -6,7 +6,7 @@ export default {
     site: {
       title: "Systemutvecklare",
       description:
-        "Systemutvecklare i Göteborg. Jag bygger .NET-system, leder tekniskt arbete och skriver om hur teknik, team och organisationer möts.",
+        "Systemutvecklare i Göteborg. Jag bygger .NET-system på Liseberg, har lett utvecklingsteam och skriver om prioritering och tekniska beslut.",
       location: "Göteborg",
     },
     nav: {
@@ -20,19 +20,20 @@ export default {
       darkMode: "Mörkt läge",
     },
     home: {
-      heading: "Systemutveckling och tekniskt ledarskap",
-      lede: "Jag bygger system och dokumenterar vad jag lär mig längs vägen — om teknik, team och hur arbetet blir gjort.",
+      heading: "Systemutvecklare",
+      lede: "Jag bygger system. Här skriver jag om det som fastnar från jobbet: oftast prioritering när behoven krockar, och hur vi får tekniken att hålla i vardagen.",
       experience: [
         {
           heading: "Mitt uppdrag i dag",
-          body: "På Liseberg utvecklar jag .NET-system för parkens gäster och interna verktyg som medarbetarna använder i den dagliga driften. Många av parkens system bygger vi själva, från användargränssnitt till API:er och databaser. Jag ansvarar för systemens arkitektur och för hur vi använder AI som stöd i utvecklingsarbetet.",
+          body: "På Liseberg bygger jag .NET-system som gästerna möter och verktyg som medarbetarna använder i driften. Mycket av det bygger vi själva: UI, API:er, databaser. Jag skriver en stor del av koden och leder hur teamet provar AI i utvecklingsarbetet.",
         },
         {
           heading: "Erfarenhet av att leda team",
-          body: "På Norion Bank ledde jag ett team av utvecklare och QA-testare som byggde ett nytt system för banken. Jag fattade de tekniska besluten och vägde olika intressenters behov mot varandra när jag prioriterade arbetet.",
+          body: "På Norion Bank ledde jag utvecklare och QA-testare som byggde ett nytt system för banken. Jag tog de tekniska besluten, vägde intressenternas behov mot varandra och avgjorde vad som skulle byggas först.",
         },
       ],
-      editorial: "Vid sidan av systemutvecklingen är jag medgrundare och chefredaktör för den akademiska tidskriften Correspondences.",
+      editorial:
+        "Vid sidan av jobbet är jag medgrundare och chefredaktör för den akademiska tidskriften Correspondences.",
       cvLink: "Läs mitt CV",
       contactLink: "Mejla mig",
       nowLink: "Vad jag gör nu",
@@ -42,28 +43,19 @@ export default {
     now: {
       documentTitle: "Nu",
       description: "Vad Jimmy Sirén Elwing arbetar med och lär sig just nu.",
-      lede: "En kort ögonblicksbild — avsiktligt lätt att hålla aktuell.",
+      lede: "En kort ögonblicksbild. Jag försöker hålla den aktuell.",
       updated: "Uppdaterad december 2026",
       writingLink: "Till tankar",
-      sections: [
-        {
-          heading: "Arbete",
-          body: "På Liseberg bygger jag .NET-system för gäster och medarbetare, med ansvar för arkitektur och för hur teamet använder AI i utvecklingsarbetet.",
-        },
-        {
-          heading: "Experiment och lärande",
-          body: "Jag provar hur AI-agenter kan hjälpa till med praktiska utvecklingsuppgifter och vad som faktiskt underlättar arbetet.",
-        },
-        {
-          heading: "Skrivande",
-          body: "Jag bygger ut den här sajten som min plats på nätet och skriver om teknik, team och hur arbetet blir gjort.",
-        },
+      paragraphs: [
+        "På Liseberg bygger jag .NET-system för gäster och medarbetare.",
+        "Just nu testar jag AI-agenter på konkreta utvecklingsuppgifter och tittar på vad som faktiskt sparar tid.",
+        "Jag bygger vidare på den här sajten och skriver om prioritering och hur vi får arbetet gjort.",
       ],
     },
     links: {
       documentTitle: "Länkar",
       description: "Offentliga profiler och publikationer för Jimmy Sirén Elwing.",
-      lede: "Här samlar jag länkar till mina offentliga profiler och till det redaktionella arbetet.",
+      lede: "Mina offentliga profiler och det redaktionella arbetet.",
       profilesHeading: "Profiler",
       publicationsHeading: "Publikationer",
       correspondencesLabel: "Correspondences (tidskrift)",
@@ -71,10 +63,10 @@ export default {
     about: {
       documentTitle: "CV",
       description:
-        "CV för Jimmy Sirén Elwing: systemutvecklare på Liseberg med ansvar för arkitektur och AI i teamet. Tidigare teamledare på Norion Bank.",
+        "CV för Jimmy Sirén Elwing: systemutvecklare på Liseberg. Tidigare teamledare på Norion Bank. Tekniska beslut, prioritering och .NET.",
       intro: [
-        "Jag har arbetat med .NET sedan 2018. På Liseberg ansvarar jag för arkitekturen i de system vi bygger tillsammans i teamet. Som teamledare på Norion Bank avgjorde jag vilka önskemål vi skulle ta vidare och i vilken ordning.",
-        "Jag började som handläggare inom inkasso och gick sedan över till systemutveckling inom bank och finans. I dag bygger jag system på Liseberg i Göteborg, för gästerna som kommer dit för att ha roligt tillsammans och för kollegorna som får parken att fungera.",
+        "Jag har arbetat med .NET sedan 2018. Som teamledare på Norion Bank avgjorde jag vilka önskemål vi skulle ta vidare och i vilken ordning. På Liseberg skriver jag fortfarande mycket av koden i system som används i drift.",
+        "Jag började som handläggare inom inkasso och gick sedan över till systemutveckling inom bank och finans. I dag bygger jag system på Liseberg i Göteborg, för gästerna som kommer dit och för kollegorna som får parken att fungera.",
       ],
       alsoHeading: "Redaktionellt arbete",
       also: [
@@ -92,43 +84,43 @@ export default {
           title: "Systemutvecklare",
           org: "Liseberg",
           period: "sep 2023 – nu",
-          body: "Tillsammans med mina kollegor utvecklar jag system för parkens gäster och interna verktyg som medarbetarna använder i den dagliga driften. Jag ansvarar för systemens arkitektur. Jag leder också teamets arbete med AI, där vi prövar nya arbetssätt och följer upp vilka som underlättar utvecklingen.",
+          body: "Jag utvecklar system för parkens gäster och interna verktyg för den dagliga driften, tillsammans med kollegorna. Jag håller i kodkvalitet och gemensam standard. Jag leder hur teamet jobbar med AI och vad vi faktiskt behåller.",
         },
         {
           title: "Team Leader Development IT",
           org: "Norion Bank",
           period: "feb 2023 – sep 2023",
-          body: "Jag ledde utvecklare och QA-testare i arbetet med ett nytt system för banken. Jag hade direktkontakt med andra team på banken och med externa leverantörer för att förstå deras behov. När önskemålen gick isär avgjorde jag vad vi skulle bygga först. Jag ansvarade också för de tekniska besluten.",
+          body: "Jag ledde utvecklare och QA-testare som byggde ett nytt system för banken. Jag pratade direkt med andra team och externa leverantörer. När önskemålen gick isär avgjorde jag vad vi skulle bygga först. De tekniska besluten låg hos mig.",
         },
         {
           title: "Technical Sub Project Manager",
           org: "Norion Bank",
           period: "maj 2021 – apr 2022",
-          body: "Som tekniskt ansvarig i ett migrationsprojekt samordnade jag arbetet och fattade de tekniska besluten. Jag förklarade vägvalen för projektledaren. För ledningsgruppen klargjorde jag vad olika alternativ innebar för projektet och rekommenderade hur vi skulle gå vidare.",
+          body: "Tekniskt ansvarig i ett migrationsprojekt. Jag samordnade arbetet, fattade de tekniska besluten och förklarade för projektledare och ledningsgrupp vad alternativen innebar. Sedan rekommenderade jag hur vi skulle gå vidare.",
         },
         {
           title: "Backend Developer",
           org: "Norion Bank",
           period: "sep 2020 – sep 2023",
-          body: "Tillsammans med teamet förvaltade jag befintliga system och byggde nya tjänster i .NET. Jag arbetade i C# och skrev T-SQL för SQL Server.",
+          body: "Jag förvaltade befintliga system och byggde nya tjänster i .NET tillsammans med teamet. C# och T-SQL mot SQL Server.",
         },
         {
           title: "Backend Developer",
           org: "Colligent (nu Ropo Capital)",
           period: "sep 2019 – aug 2020",
-          body: "Jag utvecklade inkassosystemet och tjänsterna runt det. När vi flyttade tjänster mellan två Azure-miljöer använde vi kod för att sätta upp de resurser som tjänsterna behövde i den nya miljön. Utöver utvecklingen ansvarade jag för att prioritera arbetet.",
+          body: "Jag utvecklade inkassosystemet och tjänsterna runt det. När vi flyttade tjänster mellan två Azure-miljöer satte vi upp resurserna med kod i den nya miljön. Jag prioriterade också arbetet.",
         },
         {
           title: "C# Developer Consultant",
           org: "Academic Work",
           period: "jun 2018 – aug 2019",
-          body: "Som konsult på Collector Bank, i dag Norion Bank, vidareutvecklade jag befintliga system med applikationskod i C# och databaskod i T-SQL. Jag arbetade i ett agilt team där vi delade ansvaret för leveranserna. Vi parprogrammerade, skrev enhetstester och följde en gemensam kodstandard.",
+          body: "Konsult på Collector Bank (nu Norion Bank). Jag vidareutvecklade befintliga system i C# och T-SQL. Vi jobbade agilt, parprogrammerade, skrev enhetstester och hade en gemensam kodstandard.",
         },
         {
           title: "Inkassohandläggare",
           org: "Alektum Group (nu Myntro)",
           period: "jun 2015 – mar 2018",
-          body: "Jag ansvarade för en portfölj av köpta fordringar och skötte den löpande administrationen. I inkassoärenden förhandlade jag med privatpersoner, företag och myndigheter. Jag var också skyddsombud och vice ordförande i Unionenklubben.",
+          body: "Jag skötte en portfölj av köpta fordringar och den löpande administrationen. I ärenden förhandlade jag med privatpersoner, företag och myndigheter. Jag var också skyddsombud och vice ordförande i Unionenklubben.",
         },
       ],
       languagesHeading: "Språk",
@@ -137,9 +129,9 @@ export default {
     },
     thoughts: {
       documentTitle: "Tankar",
-      description: "Tankar om teknik och hur vi arbetar tillsammans.",
+      description: "Tankar om teknik, prioritering och hur vi arbetar tillsammans.",
       heading: "Tankar",
-      lede: "Vad bygger vi först när behoven krockar? Här samlar jag tankar om teknik och hur vi arbetar tillsammans.",
+      lede: "Vad bygger vi först när behoven krockar? Korta texter om teknik och arbete.",
       empty: "Jag har inte delat några tankar här än.",
       back: "Tillbaka till alla texter",
       draft: "Utkast",
@@ -167,7 +159,7 @@ export default {
     site: {
       title: "System Developer",
       description:
-        "System developer in Gothenburg. I build .NET systems, lead technical work, and write about how technology, teams and organizations meet.",
+        "System developer in Gothenburg. I build .NET systems at Liseberg, have led development teams, and write about prioritisation and technical decisions.",
       location: "Gothenburg",
     },
     nav: {
@@ -181,50 +173,42 @@ export default {
       darkMode: "Dark mode",
     },
     home: {
-      heading: "Software development and technical leadership",
-      lede: "I build systems and write down what I learn along the way — about technology, teams, and how the work gets done.",
+      heading: "System developer",
+      lede: "I build systems. Here I write about what sticks from the job: usually prioritisation when needs collide, and how we keep the tech working day to day.",
       experience: [
         {
           heading: "My current role",
-          body: "At Liseberg I develop .NET systems for park guests and internal tools that staff use to run the park day to day. We build many of the park’s systems in-house, from user interfaces to APIs and databases. I’m responsible for their architecture and for how our team uses AI in software development.",
+          body: "At Liseberg I build .NET systems that guests use and tools that staff use to run the park. We build a lot of it ourselves: UI, APIs, databases. I write a lot of the code and lead how the team tries AI in development work.",
         },
         {
           heading: "Leading a development team",
-          body: "At Norion Bank I led a team of developers and QA testers building a new system for the bank. I made the technical decisions and weighed competing stakeholder needs when setting priorities.",
+          body: "At Norion Bank I led developers and QA testers building a new system for the bank. I made the technical calls, weighed stakeholder needs against each other, and decided what we would build first.",
         },
       ],
-      editorial: "Alongside my work in software, I’m co-founder and editor-in-chief of the academic journal Correspondences.",
+      editorial:
+        "Outside work I'm co-founder and editor-in-chief of the academic journal Correspondences.",
       cvLink: "Read my CV",
       contactLink: "Email me",
-      nowLink: "What I’m doing now",
+      nowLink: "What I'm doing now",
       linksLink: "My links",
       writingLabel: "Thoughts",
     },
     now: {
       documentTitle: "Now",
       description: "What Jimmy Sirén Elwing is working on and learning right now.",
-      lede: "A short snapshot — meant to be easy to keep current.",
+      lede: "A short snapshot. I try to keep it current.",
       updated: "Updated December 2026",
       writingLink: "To thoughts",
-      sections: [
-        {
-          heading: "Work",
-          body: "At Liseberg I build .NET systems for guests and staff, with responsibility for architecture and for how the team uses AI in software development.",
-        },
-        {
-          heading: "Experiments and learning",
-          body: "I’m trying out how AI agents can help with practical development work, and which approaches actually make the job easier.",
-        },
-        {
-          heading: "Writing",
-          body: "I’m developing this site as my place on the internet and writing about technology, teams, and how the work gets done.",
-        },
+      paragraphs: [
+        "At Liseberg I build .NET systems for guests and staff.",
+        "Right now I'm trying AI agents on concrete development tasks and watching what actually saves time.",
+        "I'm still building this site, and writing about prioritisation and how we get the work done.",
       ],
     },
     links: {
       documentTitle: "Links",
       description: "Public profiles and publications for Jimmy Sirén Elwing.",
-      lede: "A short directory of my public profiles and editorial work.",
+      lede: "My public profiles and editorial work.",
       profilesHeading: "Profiles",
       publicationsHeading: "Publications",
       correspondencesLabel: "Correspondences (journal)",
@@ -232,10 +216,10 @@ export default {
     about: {
       documentTitle: "CV",
       description:
-        "CV for Jimmy Sirén Elwing: system developer at Liseberg, responsible for architecture and the team’s work with AI. Previously a team lead at Norion Bank.",
+        "CV for Jimmy Sirén Elwing: system developer at Liseberg. Previously a team lead at Norion Bank. Technical decisions, prioritisation and .NET.",
       intro: [
-        "I’ve worked with .NET since 2018. At Liseberg I’m responsible for the architecture of the systems we build as a team. As a team lead at Norion Bank, I decided which requests we would take on and in what order.",
-        "I started out as a collections officer before moving into software development in banking and finance. Today I build software at Liseberg in Gothenburg for the guests who come to have fun together and for my colleagues who keep the park running.",
+        "I've worked with .NET since 2018. As a team lead at Norion Bank I decided which requests we would take on and in what order. At Liseberg I still write a lot of the code in systems that run in production.",
+        "I started as a collections officer, then moved into software in banking and finance. Today I build software at Liseberg in Gothenburg for the guests who come and for the colleagues who keep the park running.",
       ],
       alsoHeading: "Editorial work",
       also: [
@@ -253,43 +237,43 @@ export default {
           title: "System Developer",
           org: "Liseberg",
           period: "Sep 2023 – present",
-          body: "My colleagues and I build systems for park guests and internal tools that staff use to run the park day to day. I’m responsible for the architecture of those systems. I also lead our team’s work with AI: we try out new approaches and review which ones make development easier.",
+          body: "I build systems for park guests and internal tools for day-to-day operations, with my colleagues. I keep code quality and a shared standard. I lead how the team works with AI and what we actually keep.",
         },
         {
           title: "Team Leader Development IT",
           org: "Norion Bank",
           period: "Feb 2023 – Sep 2023",
-          body: "I led developers and QA testers building a new system for the bank. I worked directly with other teams at the bank and with external suppliers to understand their needs. When requests competed, I decided what we would build first. I was also responsible for the technical decisions.",
+          body: "I led developers and QA testers building a new system for the bank. I talked directly with other teams and external suppliers. When requests competed, I decided what we built first. The technical decisions were mine.",
         },
         {
           title: "Technical Sub Project Manager",
           org: "Norion Bank",
           period: "May 2021 – Apr 2022",
-          body: "As technical lead on a migration project, I coordinated the technical work and made the technical decisions. I explained those decisions to the project manager. I outlined what each option meant for the project and recommended a course of action to the management team.",
+          body: "Technical lead on a migration project. I coordinated the work, made the technical decisions, and explained to the project manager and management team what each option meant. Then I recommended how to proceed.",
         },
         {
           title: "Backend Developer",
           org: "Norion Bank",
           period: "Sep 2020 – Sep 2023",
-          body: "My team and I maintained existing systems and built new services in .NET. I wrote C# and worked with T-SQL on SQL Server.",
+          body: "I maintained existing systems and built new services in .NET with the team. C# and T-SQL on SQL Server.",
         },
         {
           title: "Backend Developer",
           org: "Colligent (now Ropo Capital)",
           period: "Sep 2019 – Aug 2020",
-          body: "I developed the collections system and its supporting services. When we moved services between two Azure environments, we used code to set up the resources those services needed in the new environment. Alongside development, I was responsible for prioritising the work.",
+          body: "I developed the collections system and the services around it. When we moved services between two Azure environments, we provisioned the new resources with code. I also prioritised the backlog.",
         },
         {
           title: "C# Developer Consultant",
           org: "Academic Work",
           period: "Jun 2018 – Aug 2019",
-          body: "As a consultant at Collector Bank, now Norion Bank, I worked on the bank’s existing systems, writing application code in C# and database code in T-SQL. I was part of an agile team that shared responsibility for what we delivered. We practised pair programming, wrote unit tests and followed a common coding standard.",
+          body: "Consultant at Collector Bank (now Norion Bank). I worked on existing systems in C# and T-SQL. Agile team, pair programming, unit tests, shared coding standard.",
         },
         {
           title: "Collector",
           org: "Alektum Group (now Myntro)",
           period: "Jun 2015 – Mar 2018",
-          body: "I managed a portfolio of purchased receivables and handled its day-to-day administration. In collection cases, I negotiated with individuals, companies and public authorities. I was also a safety representative and vice chair of the local Unionen branch.",
+          body: "I managed a portfolio of purchased receivables and the day-to-day admin. In cases I negotiated with individuals, companies and public authorities. I was also a safety representative and vice chair of the local Unionen branch.",
         },
       ],
       languagesHeading: "Languages",
@@ -300,8 +284,8 @@ export default {
       documentTitle: "Thoughts",
       description: "Notes on technology and how we work together.",
       heading: "Thoughts",
-      lede: "What do you build first when people need different things? These are my notes on technology and how we work together.",
-      empty: "I haven’t shared any thoughts here yet.",
+      lede: "What do you build first when people need different things? Short notes on technology and work.",
+      empty: "I haven't shared any thoughts here yet.",
       back: "Back to all notes",
       draft: "Draft",
       scheduled: "Scheduled",

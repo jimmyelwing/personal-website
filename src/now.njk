@@ -9,12 +9,11 @@ layout: layouts/base.njk
     <p class="post-meta">{{ now.updated }}</p>
   </header>
 
-  {% for item in now.sections %}
-  <section aria-labelledby="now-{{ loop.index }}">
-    <h2 id="now-{{ loop.index }}" class="section-label">{{ item.heading }}</h2>
-    <p>{{ item.body }}</p>
-  </section>
-  {% endfor %}
+  <div class="about-prose">
+    {% for paragraph in now.paragraphs %}
+    <p>{{ paragraph }}</p>
+    {% endfor %}
+  </div>
 
   <p class="back-link">
     <a href="{{ routes.thoughts[lang] | url }}">{{ now.writingLink }}</a>

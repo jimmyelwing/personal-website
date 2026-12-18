@@ -23,9 +23,9 @@ En dag slog det mig att denna specifika arbetsuppgift innebar att mina fingrar g
 
 Det fick mig att prova ett makro (jag har för mig jag använde AutoHotkey). Det var ett väldigt enkelt skript som gick igenom en Excel-lista med nummer. Under veckan samlade jag in sådana ärenden från kollegorna och från mig själv. En dag i veckan lät jag makrot gå igenom listan och göra noteringarna medan jag gjorde något annat.
 
-Den uppgiften, och flera liknande, ledde så småningom till att jag bytte bana och blev systemutvecklare. Kod lät mig göra något åt ett problem jag hade i min egen arbetsdag. Ett litet skript sparade företaget flera timmars arbete i veckan. För mig blev kod ett verktyg för att lösa ett behov.
+Den uppgiften, och flera liknande, ledde så småningom till att jag bytte bana och blev systemutvecklare. Kod lät mig göra något åt ett problem i min egen arbetsdag. Ett litet skript sparade företaget flera timmar i veckan.
 
-Jag tror inte att de som älskar själva hantverket och jag egentligen är oense. De gillar också att lösa problem. För dem tror jag att skrivandet av koden är den bästa delen. Det jag tycker mest om är att ta reda på vad någon behöver och vad man ska göra åt det. Ibland betyder det att bygga ett system eller skriva kod. Ibland räcker det med att ändra våra processer och hur vi arbetar.
+Jag tror inte att de som älskar själva hantverket och jag egentligen är oense. De gillar också att lösa problem. För dem är skrivandet av koden den bästa delen. Det jag tycker mest om är att ta reda på vad någon behöver och vad man ska göra åt det. Ibland betyder det att bygga ett system eller skriva kod. Ibland räcker det med att ändra hur vi arbetar.
 
 ---
 
@@ -35,4 +35,4 @@ Första versionen var långsam. Jag frågade agenten varför den arbetade som de
 
 Den här gången gav den mig alternativ för hur jag ville styra arbetet och ställde följdfrågor när jag körde fast. Den tog mindre tid, och agenten började föreslå saker jag tidigare hade behövt be om.
 
-Genom att experimentera hade jag kommit fram till vad jag faktiskt behövde. Och jag hade glömt bort tiden.
+Jag hade kommit fram till vad jag faktiskt behövde. Någonstans där hade eftermiddagen försvunnit.

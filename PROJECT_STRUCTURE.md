@@ -3,6 +3,9 @@
 ```
 personal-website/
   .cursorRules                 # Agent/project rules
+  .cursor/
+    skills/
+      human-writing/           # Anti-AI-tell writing skill (SKILL.md + reference.md)
   CODING_STYLE.md              # Naming and conventions
   PROJECT_STRUCTURE.md         # This file
   README.md                    # Build, preview, Markdown post formatting, GitHub Pages + domain
@@ -40,7 +43,7 @@ personal-website/
     404.njk / 404.11tydata.js  # Bilingual 404, noindex
     index.njk / index.11tydata.js    # Identity lede, current work, leadership, editorial note, CV/links/email, writing list
     about.njk / about.11tydata.js    # CV page; public URLs /cv/ and /en/cv/
-    now.njk / now.11tydata.js        # Current focus snapshot; /nu/ and /en/now/
+    now.njk / now.11tydata.js        # Current focus as short paragraphs; /nu/ and /en/now/
     links.njk / links.11tydata.js    # Public profiles directory; /lankar/ and /en/links/
     blog/
       index.njk / index.11tydata.js   # Public URLs: /tankar/ and /en/thoughts/

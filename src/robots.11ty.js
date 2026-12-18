@@ -11,7 +11,7 @@ export function render(data) {
   const llms = absoluteUrl(origin, "/llms.txt");
 
   return `# Search crawlers and AI search: allow.
-# OpenAI training crawl (GPTBot): disallow — deliberate preference, not a guarantee.
+# OpenAI training crawl (GPTBot): disallow (deliberate preference, not a guarantee).
 # OAI-SearchBot / ChatGPT-User: allow for ChatGPT Search and user-triggered fetches.
 
 User-agent: GPTBot
